@@ -1,0 +1,211 @@
+{
+  "site": {
+    "name": "Vajravows",
+    "tagline": "Cinematic wedding films & editorial photography",
+    "description": "Vajravows is a Bengaluru wedding studio crafting cinematic films and editorial photography across Karnataka, India and destination weddings.",
+    "url": "https://vajravows.com",
+    "base": "Bengaluru",
+    "serviceArea": "Karnataka + beyond",
+    "contact": {
+      "whatsappNumber": "[91XXXXXXXXXX]",
+      "email": "[hello@vajravows.com]",
+      "phone": "[+91XXXXXXXXXX]",
+      "instagram": "https://instagram.com/vajravows_weddingfilms"
+    },
+    "stats": {
+      "weddings": "[150]",
+      "years": "[6]",
+      "cities": "[8]",
+      "films": "[120]"
+    },
+    "priceFrom": "[₹___]",
+    "whatsappMessage": "Hi Vajravows, I'd like to check availability for my wedding date.",
+    "nav": [
+      { "href": "/films", "label": "Films" },
+      { "href": "/portfolio", "label": "Portfolio" },
+      { "href": "/about", "label": "About" },
+      { "href": "/investment", "label": "Investment" },
+      { "href": "/journal", "label": "Journal" },
+      { "href": "/contact", "label": "Contact" }
+    ]
+  },
+
+  "trustStats": [
+    { "value": "[150]+", "label": "Weddings Filmed" },
+    { "value": "[6]", "label": "Years" },
+    { "value": "[8]", "label": "Cities" },
+    { "value": "[120]+", "label": "Films Delivered" }
+  ],
+
+  "services": [
+    { "title": "Wedding Films", "blurb": "Cinematic films — teaser, highlight and feature — scored and edited to feel exactly like your day." },
+    { "title": "Wedding Photography", "blurb": "Editorial, timeless images delivered as a full gallery, not just a curated handful." },
+    { "title": "Pre-Wedding & Couple Shoots", "blurb": "Relaxed, beautifully directed sessions that get you comfortable long before the wedding." },
+    { "title": "Multi-Event Coverage", "blurb": "Haldi, Mehndi, Sangeet, Wedding, Reception — one unified team across every ritual." }
+  ],
+
+  "positioning": {
+    "heading": "Most studios show up on the day. We plan it, then disappear into it.",
+    "points": [
+      "We plan coverage around your rituals and the light — not a generic shot list.",
+      "One unified film and photography team, so nothing is missed from either angle.",
+      "No constant posing — we direct only when it helps, then let the day breathe.",
+      "A film that feels like the day actually felt, not a music video of strangers.",
+      "On-time delivery, with every date agreed in writing before we begin."
+    ]
+  },
+
+  "process": [
+    { "n": "01", "title": "Tell us your story", "detail": "Share your dates, venues and the events you're planning. We'll check availability and send a tailored quote." },
+    { "n": "02", "title": "We build the coverage plan", "detail": "Together we map the rituals, timeline and light, so the right crew is in the right place all day." },
+    { "n": "03", "title": "Be fully present", "detail": "On the day, we disappear into it — then return a film and gallery that feel exactly like it did." }
+  ],
+
+  "weddings": [
+    { "slug": "priya-arjun", "couple": "Priya & Arjun", "venue": "The Leela Palace", "city": "Udaipur", "date": "Nov 2025", "image": "[PLACEHOLDER:/public/weddings/priya-arjun.jpg]", "quote": "They turned our chaos into poetry." },
+    { "slug": "rohan-meera", "couple": "Rohan & Meera", "venue": "Taj West End", "city": "Bengaluru", "date": "Feb 2025", "image": "[PLACEHOLDER:/public/weddings/rohan-meera.jpg]", "quote": "Every frame feels like a memory we forgot we had." },
+    { "slug": "kabir-anika", "couple": "Kabir & Anika", "venue": "W Goa", "city": "Goa", "date": "Jan 2025", "image": "[PLACEHOLDER:/public/weddings/kabir-anika.jpg]", "quote": "The film made our families cry — happy tears." },
+    { "slug": "vivaan-tara", "couple": "Vivaan & Tara", "venue": "Rambagh Palace", "city": "Jaipur", "date": "Dec 2024", "image": "[PLACEHOLDER:/public/weddings/vivaan-tara.jpg]", "quote": "Effortless presence, breathtaking results." }
+  ],
+
+  "films": [
+    { "slug": "priya-arjun", "title": "A Palace by the Lake", "couple": "Priya & Arjun", "city": "Udaipur", "provider": "youtube", "videoId": "[PLACEHOLDER_YOUTUBE_ID]" },
+    { "slug": "rohan-meera", "title": "Hometown Vows", "couple": "Rohan & Meera", "city": "Bengaluru", "provider": "youtube", "videoId": "[PLACEHOLDER_YOUTUBE_ID]" },
+    { "slug": "kabir-anika", "title": "Where the Sea Begins", "couple": "Kabir & Anika", "city": "Goa", "provider": "youtube", "videoId": "[PLACEHOLDER_YOUTUBE_ID]" },
+    { "slug": "vivaan-tara", "title": "City of Gold", "couple": "Vivaan & Tara", "city": "Jaipur", "provider": "youtube", "videoId": "[PLACEHOLDER_YOUTUBE_ID]" }
+  ],
+
+  "portfolio": [
+    { "slug": "priya-arjun", "title": "Priya & Arjun · Udaipur", "type": "Wedding", "imageCount": 8, "imageFolder": "[PLACEHOLDER:/public/portfolio/priya-arjun/]" },
+    { "slug": "rohan-meera", "title": "Rohan & Meera · Bengaluru", "type": "Wedding", "imageCount": 8, "imageFolder": "[PLACEHOLDER:/public/portfolio/rohan-meera/]" },
+    { "slug": "kabir-anika", "title": "Kabir & Anika · Goa", "type": "Pre-wedding", "imageCount": 6, "imageFolder": "[PLACEHOLDER:/public/portfolio/kabir-anika/]" },
+    { "slug": "vivaan-tara", "title": "Vivaan & Tara · Jaipur", "type": "Reception", "imageCount": 6, "imageFolder": "[PLACEHOLDER:/public/portfolio/vivaan-tara/]" }
+  ],
+
+  "testimonials": [
+    { "couple": "Priya & Arjun", "city": "Udaipur", "rating": 5, "quote": "Vajravows didn't just photograph our wedding — they understood it. The film is something we'll show our grandchildren." },
+    { "couple": "Rohan & Meera", "city": "Bengaluru", "rating": 5, "quote": "Calm, intentional and invisible when it mattered. The images feel like us on our best day." },
+    { "couple": "Kabir & Anika", "city": "Goa", "rating": 5, "quote": "We were nervous on camera. By the end we forgot they were there. The results speak for themselves." }
+  ],
+
+  "packages": [
+    {
+      "name": "Essentials",
+      "tagline": "Single-day, photography-led coverage.",
+      "priceFrom": "₹[PLACEHOLDER]",
+      "featured": false,
+      "includes": [
+        "1 photographer, up to 8 hours",
+        "300+ edited high-resolution images",
+        "Online gallery with download",
+        "Single-day event (wedding or reception)"
+      ]
+    },
+    {
+      "name": "Signature",
+      "tagline": "Our most-loved photo + film coverage.",
+      "priceFrom": "₹[PLACEHOLDER]",
+      "featured": true,
+      "includes": [
+        "2 photographers + 1 cinematographer",
+        "Full wedding + reception coverage",
+        "500+ edited images + 3–5 min highlight film",
+        "Pre-wedding consultation & shot planning",
+        "Online gallery + premium delivery box"
+      ]
+    },
+    {
+      "name": "Cinematic",
+      "tagline": "Multi-day, full creative production.",
+      "priceFrom": "₹[PLACEHOLDER]",
+      "featured": false,
+      "includes": [
+        "Dedicated photo + film crew",
+        "Multi-day / multi-city coverage",
+        "Feature film + highlight + teaser",
+        "Drone & second-angle coverage",
+        "Album design + heirloom prints"
+      ]
+    }
+  ],
+
+  "pricingFaq": [
+    { "q": "What does pricing depend on?", "a": "Coverage days, number of events, crew size, travel, and deliverables (photo only vs. photo + film). Every wedding is quoted to fit." },
+    { "q": "Do you travel outside Bengaluru?", "a": "Yes — we shoot across India and abroad. Travel and stay are added at actuals for destinations outside our base city." },
+    { "q": "How much is the booking advance?", "a": "[PLACEHOLDER] Typically a percentage of the package to reserve your date, with the balance due before delivery." },
+    { "q": "When do we receive our photos and film?", "a": "[PLACEHOLDER] A sneak-peek within days, the full gallery in a few weeks, and films within the agreed timeline." }
+  ],
+
+  "faqs": [
+    { "q": "How far in advance should we book?", "a": "Most couples reserve 6–12 months ahead, and peak season dates go first. If your date is close, message us on WhatsApp — we'll tell you honestly if we're free." },
+    { "q": "Do you cover all the events — Haldi, Mehndi, Sangeet, Wedding, Reception?", "a": "Yes. We plan coverage around your full sequence of rituals so nothing is rushed or missed, whether it's a single day or a multi-day celebration." },
+    { "q": "How long until we get our photos and film?", "a": "[PLACEHOLDER] A sneak peek within days, your full gallery in a few weeks, and films within the agreed timeline — every delivery date is in writing." },
+    { "q": "Do you travel for destination weddings?", "a": "Across India and abroad. Travel and stay are added at actuals for anything outside Bengaluru; we handle the logistics so you don't have to." },
+    { "q": "How many photos and how long is the film?", "a": "[PLACEHOLDER] Counts depend on your package and events. Expect a curated full gallery plus a highlight film, with a longer feature film on larger collections." },
+    { "q": "Can we customise a package?", "a": "Always. The tiers are starting points — we shape coverage, crew and deliverables around your days and budget." },
+    { "q": "How do we reserve our date?", "a": "[PLACEHOLDER] A booking advance holds your date, with the balance due before delivery. Reach out and we'll send the simple next steps." }
+  ],
+
+  "team": {
+    "founder": {
+      "name": "[PLACEHOLDER] Founder Name",
+      "role": "Founder & Lead Cinematographer",
+      "image": "[PLACEHOLDER:/public/team/founder.jpg]",
+      "bio": "[PLACEHOLDER] A short founder story — what drew you to weddings, your philosophy, and why couples trust you with the most important day of their lives."
+    },
+    "members": [
+      { "name": "[PLACEHOLDER] Name", "role": "Lead Photographer", "image": "[PLACEHOLDER:/public/team/team1.jpg]", "bio": "[PLACEHOLDER] short bio." },
+      { "name": "[PLACEHOLDER] Name", "role": "Film Editor", "image": "[PLACEHOLDER:/public/team/team2.jpg]", "bio": "[PLACEHOLDER] short bio." },
+      { "name": "[PLACEHOLDER] Name", "role": "Producer", "image": "[PLACEHOLDER:/public/team/team3.jpg]", "bio": "[PLACEHOLDER] short bio." }
+    ]
+  },
+
+  "journal": [
+    {
+      "slug": "bengaluru-wedding-photographer",
+      "title": "Choosing a Bengaluru Wedding Photographer: A Couple's Guide",
+      "excerpt": "How to find a wedding photographer in Bengaluru whose style, pace and presence match your day.",
+      "date": "2026-05-12",
+      "readMins": 6,
+      "image": "[PLACEHOLDER:/public/journal/bengaluru-wedding-photographer.jpg]",
+      "keywords": ["Bengaluru wedding photographer", "wedding photography Bengaluru"],
+      "body": [
+        "Your wedding photographer will spend more time with you on your wedding day than almost anyone else. Choosing the right one in a city as vibrant as Bengaluru is less about gear and more about fit.",
+        "[PLACEHOLDER] Start with style. Editorial, documentary, traditional — decide what you're drawn to before you compare names.",
+        "[PLACEHOLDER] Then look at full galleries, not just highlights. A consistent full wedding tells you more than ten perfect frames.",
+        "Finally, meet them. The right Bengaluru wedding photographer should feel like a calm presence you forget is there."
+      ]
+    },
+    {
+      "slug": "wedding-film-cost-in-bengaluru",
+      "title": "What Does a Wedding Film Cost in Bengaluru?",
+      "excerpt": "A transparent look at what shapes wedding film pricing in Bengaluru — and how to budget for one you'll rewatch forever.",
+      "date": "2026-04-02",
+      "readMins": 7,
+      "image": "[PLACEHOLDER:/public/journal/wedding-film-cost-in-bengaluru.jpg]",
+      "keywords": ["wedding film cost in Bengaluru", "wedding videography Bengaluru"],
+      "body": [
+        "Wedding film cost in Bengaluru varies widely, and for good reason — a film is a small production.",
+        "[PLACEHOLDER] Crew size, number of days, drone work, and the length of the final film all move the price.",
+        "[PLACEHOLDER] A highlight film differs from a feature film; most couples want both a short teaser and a longer story.",
+        "Think of it as an heirloom. The cost is real, but so is rewatching your vows a decade from now."
+      ]
+    }
+  ],
+
+  "inquiryForm": {
+    "endpoint": "/api/inquire",
+    "webhookEnv": "N8N_WEBHOOK_URL",
+    "fields": [
+      { "name": "name", "label": "Your name", "type": "text", "required": true },
+      { "name": "whatsapp", "label": "WhatsApp number", "type": "text", "required": true },
+      { "name": "email", "label": "Email", "type": "email", "required": true },
+      { "name": "weddingDate", "label": "Wedding date(s)", "type": "text", "required": false },
+      { "name": "venueCity", "label": "Venue / city", "type": "text", "required": false },
+      { "name": "events", "label": "Events", "type": "multiselect", "required": false, "options": ["Haldi", "Mehndi", "Sangeet", "Wedding", "Reception", "Pre-wedding"] },
+      { "name": "coverage", "label": "Coverage", "type": "select", "required": true, "options": ["Film", "Photo", "Both"] },
+      { "name": "budgetRange", "label": "Budget range", "type": "select", "required": false, "options": ["Under ₹1L", "₹1L – ₹2.5L", "₹2.5L – ₹5L", "₹5L+"] },
+      { "name": "message", "label": "Tell us about your wedding", "type": "textarea", "required": false }
+    ]
+  }
+}
