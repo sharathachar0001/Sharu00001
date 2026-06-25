@@ -6,7 +6,7 @@ import { Reveal } from "@/components/Reveal";
 import { Button } from "@/components/Button";
 import { whatsappLink, site } from "@/lib/data/site";
 import { packages, pricingFaq } from "@/lib/data/packages";
-import { FaqAccordion } from "./FaqAccordion";
+import { FaqAccordion } from "@/components/FaqAccordion";
 
 export const metadata: Metadata = pageMeta({
   title: "Investment",
@@ -23,10 +23,10 @@ export default function InvestmentPage() {
         <div className="grid gap-6 md:grid-cols-3">
           {packages.map((p, i) => (
             <Reveal key={p.name} delay={i * 0.08}>
-              <div className={`flex h-full flex-col border p-8 ${p.featured ? "border-bronze bg-charcoal text-ivory" : "border-taupe/30"}`}>
+              <div className={`flex h-full flex-col border p-8 ${p.featured ? "border-bronze bg-charcoal text-ivory" : "border-ink/15"}`}>
                 {p.featured && <span className="mb-3 text-xs uppercase tracking-[0.25em] text-bronze">Most loved</span>}
                 <h2 className="font-display text-3xl">{p.name}</h2>
-                <p className={`mt-2 text-sm ${p.featured ? "text-taupe" : "text-taupe"}`}>{p.tagline}</p>
+                <p className={`mt-2 text-sm ${p.featured ? "text-taupe" : "text-ink/70"}`}>{p.tagline}</p>
                 <div className="mt-5 text-bronze">From {p.priceFrom}</div>
                 <ul className="mt-6 flex-1 space-y-3 text-sm">
                   {p.includes.map((inc) => (

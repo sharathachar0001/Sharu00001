@@ -26,7 +26,7 @@ export default function AboutPage() {
           <Reveal delay={0.1}>
             <Eyebrow>{founder.role}</Eyebrow>
             <h2 className="mt-4 font-display text-4xl">{founder.name}</h2>
-            <p className="mt-6 text-taupe">{founder.bio}</p>
+            <p className="mt-6 text-ink/70">{founder.bio}</p>
           </Reveal>
         </div>
       </Section>

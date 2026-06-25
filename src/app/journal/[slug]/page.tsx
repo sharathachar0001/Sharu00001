@@ -50,7 +50,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </div>
           <div className="mt-12 border-t border-taupe/30 pt-8">
             <p className="font-display text-2xl">Planning your wedding?</p>
-            <p className="mt-2 text-taupe">We&apos;d love to hear about your day.</p>
+            <p className="mt-2 text-ink/70">We&apos;d love to hear about your day.</p>
             <div className="mt-6"><Button href="/contact">Check your date</Button></div>
           </div>
         </article>

@@ -27,7 +27,7 @@ export default function JournalPage() {
                   {new Date(p.date).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })} · {p.readMins} min read
                 </div>
                 <h2 className="mt-2 font-display text-3xl group-hover:text-bronze">{p.title}</h2>
-                <p className="mt-2 text-taupe">{p.excerpt}</p>
+                <p className="mt-2 text-ink/70">{p.excerpt}</p>
               </Link>
             </Reveal>
           ))}

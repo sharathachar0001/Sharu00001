@@ -30,7 +30,7 @@ export default function ContactPage() {
             </div>
             <div>
               <h2 className="font-display text-2xl">Based in</h2>
-              <p className="mt-3 text-sm text-taupe">{site.base}, India — available for travel and destination weddings worldwide.</p>
+              <p className="mt-3 text-sm text-ink/70">{site.base}, India — available for travel and destination weddings worldwide.</p>
             </div>
           </aside>
         </div>

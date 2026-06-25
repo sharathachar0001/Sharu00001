@@ -2,15 +2,13 @@ import { NextResponse } from "next/server";
 
 type Inquiry = {
   name?: string;
-  partnerName?: string;
+  whatsapp?: string;
   email?: string;
-  phone?: string;
   weddingDate?: string;
-  cityVenue?: string;
+  venueCity?: string;
   events?: string[];
-  services?: string;
-  budget?: string;
-  heardFrom?: string;
+  coverage?: string;
+  budgetRange?: string;
   message?: string;
 };
 
@@ -26,13 +24,13 @@ export async function POST(request: Request) {
 
   // Server-side validation.
   if (!data.name?.trim()) return NextResponse.json({ error: "Name is required." }, { status: 400 });
+  if (!data.whatsapp?.trim()) return NextResponse.json({ error: "WhatsApp number is required." }, { status: 400 });
   if (!data.email || !isEmail(data.email)) return NextResponse.json({ error: "A valid email is required." }, { status: 400 });
-  if (!data.phone?.trim()) return NextResponse.json({ error: "Phone / WhatsApp is required." }, { status: 400 });
-  if (!data.services?.trim()) return NextResponse.json({ error: "Please select a service." }, { status: 400 });
+  if (!data.coverage?.trim()) return NextResponse.json({ error: "Please select coverage." }, { status: 400 });
 
   const webhook = process.env.N8N_WEBHOOK_URL;
   if (!webhook) {
-    // Don't hang the UI — log and accept the lead even if the webhook is unconfigured.
+    // Don't block the UI — log and still confirm to the user.
     console.error("N8N_WEBHOOK_URL is not set; inquiry received but not forwarded.");
     return NextResponse.json({ ok: true, forwarded: false });
   }

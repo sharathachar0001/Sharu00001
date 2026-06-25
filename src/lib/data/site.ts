@@ -1,24 +1,25 @@
 export const site = {
   name: "Vajravows",
-  tagline: "Wedding photography & cinematic films",
+  tagline: "Cinematic wedding films & editorial photography",
   description:
-    "Vajravows is a Bengaluru-based wedding photography and cinematic film studio crafting timeless, editorial wedding stories across India.",
+    "Vajravows is a Bengaluru wedding studio crafting cinematic films and editorial photography across Karnataka, India and destination weddings.",
   url: "https://vajravows.com",
   base: "Bengaluru",
-  // [PLACEHOLDER] Replace contact details with real values.
+  serviceArea: "Karnataka + beyond",
+  // [PLACEHOLDER] Replace bracketed values with real details.
   contact: {
-    whatsapp: "[PLACEHOLDER_WHATSAPP]", // digits only, e.g. 9198XXXXXXXX
-    email: "[PLACEHOLDER_EMAIL]",
-    phone: "[PLACEHOLDER_PHONE]",
-    instagram: "[PLACEHOLDER_INSTAGRAM_HANDLE]",
+    whatsappNumber: "[91XXXXXXXXXX]", // digits only, country code first
+    email: "[hello@vajravows.com]",
+    phone: "[+91XXXXXXXXXX]",
+    instagram: "https://instagram.com/vajravows_weddingfilms",
   },
-  priceFrom: "₹[PLACEHOLDER_PRICE]",
-  stats: [
-    { value: "[PLACEHOLDER]+", label: "Weddings" },
-    { value: "[PLACEHOLDER]+", label: "Years" },
-    { value: "[PLACEHOLDER]+", label: "Cities" },
-    { value: "[PLACEHOLDER]+", label: "Films" },
-  ],
+  stats: {
+    weddings: "[150]",
+    years: "[6]",
+    cities: "[8]",
+    films: "[120]",
+  },
+  priceFrom: "[₹___]",
   nav: [
     { href: "/films", label: "Films" },
     { href: "/portfolio", label: "Portfolio" },
@@ -29,8 +30,15 @@ export const site = {
   ],
 };
 
-export const whatsappLink = (text = "Hi Vajravows, I'd love to know more about your wedding coverage.") =>
-  `https://wa.me/${site.contact.whatsapp}?text=${encodeURIComponent(text)}`;
+export const trustStats = [
+  { value: `${site.stats.weddings}+`, label: "Weddings Filmed" },
+  { value: `${site.stats.years}`, label: "Years" },
+  { value: `${site.stats.cities}`, label: "Cities" },
+  { value: `${site.stats.films}+`, label: "Films Delivered" },
+];
 
-export const instagramLink = () =>
-  `https://instagram.com/${site.contact.instagram.replace("@", "")}`;
+export const whatsappLink = (
+  text = "Hi Vajravows, I'd like to check availability for my wedding date.",
+) => `https://wa.me/${site.contact.whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+export const instagramLink = () => site.contact.instagram;

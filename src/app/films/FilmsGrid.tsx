@@ -28,7 +28,7 @@ export function FilmsGrid() {
                 <span className="flex h-14 w-14 items-center justify-center rounded-full border border-ivory/70 text-ivory transition-transform group-hover:scale-110">▶</span>
               </div>
               <h2 className="mt-4 font-display text-2xl group-hover:text-bronze">{f.title}</h2>
-              <p className="text-xs uppercase tracking-[0.2em] text-taupe">{f.couple} · {f.city}</p>
+              <p className="text-xs uppercase tracking-[0.2em] text-ink/60">{f.couple} · {f.city}</p>
             </button>
           </Reveal>
         ))}

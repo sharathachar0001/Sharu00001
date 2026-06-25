@@ -13,15 +13,17 @@ export function FeaturedWeddings() {
         </Reveal>
       </div>
       <div className="mt-14">
-        {weddings.map((w, i) => (
-          <Link key={w.slug} href="/portfolio" className="group relative block h-[70vh] min-h-[420px] w-full overflow-hidden">
-            {/* [PLACEHOLDER] Solène-style full-bleed band image for {w.couple}. */}
+        {weddings.map((w) => (
+          <Link key={w.slug} href="/films" className="group relative block h-[70vh] min-h-[420px] w-full overflow-hidden">
+            {/* [PLACEHOLDER] Solène-style full-bleed band for {w.couple}. */}
             <div className="vv-placeholder absolute inset-0 transition-transform duration-[1200ms] group-hover:scale-105" aria-hidden="true" />
-            <div className="absolute inset-0 bg-ink/40 transition-opacity group-hover:bg-ink/30" aria-hidden="true" />
+            <div className="absolute inset-0 bg-charcoal/45 transition-opacity group-hover:bg-charcoal/35" aria-hidden="true" />
             <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center text-ivory">
-              <span className="text-xs uppercase tracking-[0.35em] text-bronze">{String(i + 1).padStart(2, "0")} · {w.city}</span>
-              <h3 className="mt-4 font-display text-4xl md:text-6xl">{w.couple}</h3>
-              <p className="mt-4 max-w-md text-sm italic text-ivory/80">&ldquo;{w.quote}&rdquo;</p>
+              <h3 className="font-display text-4xl uppercase tracking-[0.15em] md:text-6xl">{w.couple}</h3>
+              <p className="mt-4 text-xs uppercase tracking-[0.3em] text-taupe">{w.venue} · {w.city} · {w.date}</p>
+              <span className="mt-6 text-xs uppercase tracking-[0.2em] text-bronze opacity-0 transition-opacity group-hover:opacity-100">
+                Watch the film →
+              </span>
             </div>
           </Link>
         ))}

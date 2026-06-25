@@ -34,11 +34,19 @@ export function Header() {
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
-          {site.nav.map((n) => (
-            <Link key={n.href} href={n.href} className="text-xs uppercase tracking-[0.2em] text-ivory/80 hover:text-bronze transition-colors">
-              {n.label}
-            </Link>
-          ))}
+          {site.nav
+            .filter((n) => n.href !== "/contact")
+            .map((n) => (
+              <Link key={n.href} href={n.href} className="text-xs uppercase tracking-[0.2em] text-ivory/80 hover:text-bronze transition-colors">
+                {n.label}
+              </Link>
+            ))}
+          <Link
+            href="/contact"
+            className="border border-bronze px-5 py-2 text-xs uppercase tracking-[0.2em] text-bronze transition-colors hover:bg-bronze hover:text-ivory"
+          >
+            Inquire
+          </Link>
         </nav>
 
         <button
